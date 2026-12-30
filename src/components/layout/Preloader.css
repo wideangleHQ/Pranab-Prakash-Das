@@ -1,0 +1,157 @@
+.preloader {
+  /* Widest line in ems of the font size, and the number of lines. */
+  --fit: 3.2;
+  --lines: 5;
+  --edge: max(var(--page-gutter), 1.25rem);
+  --top: max(var(--edge), env(safe-area-inset-top));
+  --bottom: max(var(--edge), env(safe-area-inset-bottom));
+  /* Space left for the title, between the two rows of small text. */
+  --room: calc(100svh - var(--top) - var(--bottom) - 5.5rem);
+  --size: min(
+    (min(100vw, 100rem + 2 * var(--page-gutter)) - 2 * var(--page-gutter)) /
+      var(--fit),
+    var(--room) / var(--lines) / 0.98
+  );
+
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: var(--top) max(var(--page-gutter), (100vw - 100rem) / 2)
+    var(--bottom);
+  overflow: hidden;
+  background: var(--color-deep-green);
+  color: #f6f1e6;
+}
+
+@media (orientation: landscape) {
+  .preloader {
+    --fit: 3.85;
+    --lines: 3;
+  }
+}
+
+[data-preloader] .preloader {
+  display: flex;
+}
+
+/* The page cannot be scrolled, clicked or tabbed into until the exit starts. */
+html[data-preloader="wait"],
+html[data-preloader="on"] {
+  overflow: hidden;
+  scrollbar-gutter: auto;
+}
+
+html:is([data-preloader="wait"], [data-preloader="on"])
+  body
+  > :not(.preloader) {
+  visibility: hidden;
+}
+
+/* Holds the hero's entrance, so it plays as the page is revealed. */
+html:is([data-preloader="wait"], [data-preloader="on"]) .enter {
+  animation: none;
+}
+
+.preloader__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: clamp(0.75rem, 0.68rem + 0.3vw, 1rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.preloader__title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--size);
+  /* Opens up on tall screens, so the title still fills the height. */
+  line-height: clamp(0.98em, var(--room) / var(--lines), 1.06em);
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.preloader__line {
+  display: block;
+}
+
+.preloader__mask {
+  display: block;
+  /* Room for the tail of the J, without moving the lines apart. */
+  padding-bottom: 0.16em;
+  margin-bottom: -0.16em;
+  overflow: clip;
+}
+
+.preloader__word {
+  display: block;
+}
+
+@media (orientation: landscape) {
+  .preloader__line {
+    display: flex;
+    gap: 0.2em;
+  }
+
+  /* Reaches the right edge, so the title spans the whole screen. */
+  .preloader__line:last-child {
+    justify-content: flex-end;
+  }
+}
+
+.preloader__progress {
+  position: absolute;
+  inset: auto 0 0;
+  height: 3px;
+  background: currentColor;
+  opacity: 0.7;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-preloader="wait"] .preloader__word {
+    transform: translateY(130%);
+  }
+
+  [data-preloader="wait"] .preloader__row {
+    opacity: 0;
+  }
+
+  .preloader__word {
+    transition: transform 1000ms var(--ease-editorial);
+  }
+
+  .preloader__line:nth-child(2) .preloader__word {
+    transition-delay: 110ms;
+  }
+
+  .preloader__line:nth-child(3) .preloader__word {
+    transition-delay: 220ms;
+  }
+
+  .preloader__row {
+    transition: opacity 700ms var(--ease-standard) 500ms;
+  }
+
+  .preloader__progress {
+    transition: transform 2100ms var(--ease-layout);
+  }
+
+  [data-preloader="exit"] .preloader {
+    transform: translateY(-100%);
+    transition: transform 900ms var(--ease-layout);
+  }
+}
+
+[data-preloader="on"] .preloader__progress,
+[data-preloader="exit"] .preloader__progress {
+  transform: scaleX(1);
+}

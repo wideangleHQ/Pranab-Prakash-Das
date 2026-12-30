@@ -4,6 +4,7 @@ import {
   Instrument_Serif,
   Noto_Sans_Oriya,
 } from "next/font/google";
+import { Preloader } from "@/components/layout/Preloader";
 import "./globals.css";
 
 const instrumentSerif = Instrument_Serif({
@@ -54,9 +55,14 @@ export default function RootLayout({
     <html
       lang="en"
       data-scroll-behavior="smooth"
+      // The preloader script sets an attribute here before React starts.
+      suppressHydrationWarning
       className={`${instrumentSerif.variable} ${instrumentSans.variable} ${notoSansOriya.variable}`}
     >
-      <body className="font-sans antialiased">{children}</body>
+      <body className="font-sans antialiased">
+        <Preloader />
+        {children}
+      </body>
     </html>
   );
 }
