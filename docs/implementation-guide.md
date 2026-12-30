@@ -204,16 +204,15 @@ Recommended sequence:
 
 1. Hero / Introduction.
 2. Beyond the Position.
-3. Early Life & Personal Background.
-4. Career at a Glance.
-5. Journey of Leadership.
-6. Administrative Experience & Ministerial Responsibilities.
-7. Areas of Public Contribution.
-8. Leadership & Organisational Responsibilities.
-9. Rooted in Odisha.
-10. Public Life, Events & Media.
-11. Personal Interests & Beyond Politics.
-12. Closing Statement & Official Contact.
+3. Career at a Glance.
+4. Journey of Leadership.
+5. Administrative Experience & Ministerial Responsibilities.
+6. Areas of Public Contribution.
+7. Leadership & Organisational Responsibilities.
+8. Rooted in Odisha.
+9. Public Life, Events & Media.
+10. Personal Interests & Beyond Politics.
+11. Closing Statement & Official Contact.
 
 Each section should be developed as an independent, reusable component.
 
@@ -224,7 +223,6 @@ components/
 └── sections/
     ├── HeroSection.tsx
     ├── BeyondPositionSection.tsx
-    ├── BiographySection.tsx
     ├── CareerAtGlanceSection.tsx
     ├── LeadershipJourneySection.tsx
     ├── AdministrativeExperienceSection.tsx
@@ -397,6 +395,13 @@ Prioritise:
 Avoid turning every desktop column into a long vertical stack.
 
 Do not hide important information simply to shorten the mobile experience.
+
+### Responsive system (as built)
+
+- **Base sizes** use `clamp()` tokens in `globals.css`: `type-*`, `--page-gutter` (includes safe-area insets) and `--section-pad` (follows width and height).
+- **Above 1920 × 1080** the root font size grows with the smaller of width and height, so everything in `rem` keeps its proportions up to 4K. Use `rem`, not `px`, for new sizes; keep the content width at `100rem`.
+- **Composition variants:** `split:` (two columns: 40rem up, and landscape phones) and `wide:` (landscape screens from 35rem). Use them where the layout depends on shape; use `md:`/`lg:` for the rest.
+- **One section, one screen:** heights come from `100svh - var(--header-height)` with a readable minimum. The timeline, the card stack and text-heavy sections on phones run longer; do not shrink text to prevent it.
 
 ### Responsive QA viewports
 
@@ -798,6 +803,35 @@ If a new dependency or major architectural pattern is introduced, document its p
 Keep documentation concise, accurate and actionable.
 
 ---
+
+### Skeleton implementation notes
+
+Recorded when the homepage skeleton was built. Section order matches the approved architecture.
+
+- **Placeholders:** a record with `isPlaceholder: true` holds bracketed copy and makes no claim. To publish real content, replace the copy, add its `sourceIds`, set `verificationStatus` to `verified` and remove the flag. `selectDisplayable` keeps every other status off the page, and `npm test` checks these rules.
+- **Photographs:** set `src`, `alt` and `usagePermission: "approved"` in `src/content/media/assets.ts`. `MediaFrame` then replaces the labelled frame with the image.
+- **Navigation:** `src/content/sections.ts` is the only list of sections. The desktop bar shows seven links. `SectionMenu` serves as both the mobile menu and the full desktop index, so there is no separate `MobileNavigation`.
+- **Leadership timeline:** vertical at every width, rather than the horizontal track in `content-architecture.md`. From `lg` a sticky year index (`TimelineProgress`) follows the scroll; below that each entry has an inline rail. It runs to eight steps, more than the two to four `interaction-motion.md` suggests, because the page scrolls normally and nothing is locked.
+- **Administrative Experience:** shows `client_provided` records, an exception to `content-model.md` §22 made for the client's supplied wording. Confirm each against a source and mark it `verified` before launch. Every other section still publishes verified records only.
+- **Administrative accordion:** React Bits `AccordionGallery` (GSAP), five roles, with the introduction above it; stacked below 768px. The caption was extended for year, designation and description.
+- **Leadership beyond the legislature:** `LeadershipCarousel`, a scroll-snap carousel with no library: native touch and trackpad, plus icon arrows at the slider edges, dots, arrow keys and mouse drag. No autoplay. The heading is vertical from `lg` up.
+- **Rooted in Odisha:** a compact white band: one row from `lg`, heading above three columns on tablet, rows on phones. Typography and Phosphor icons only (`MapPin`, `Bank` for landmark, `Stack` for layers); no images. It shows `client_provided` copy.
+- **Closing & contact (`#closing-contact`):** quotation and contact in 13:7 columns on white, the same as Rooted in Odisha, and together with it fills at least one screen below the navigation. The quotation is upright throughout. Only the channels in `content/profile/contact.ts` are shown.
+- **Section photographs:** files in `src/assets/Images` are imported in `content/media/photographs.ts`, keyed by media asset ID; alt text, credit and focal point stay in `assets.ts`. A card without an entry there keeps its placeholder (currently the 2017 portfolio). The substation, office building, health camp and ruins are contextual, not records of his participation.
+- **Public contributions:** React Bits `ScrollStack` in page-scroll mode, pinned 5rem down, on the site's content edges. `smoothScroll={false}` keeps the page on native scrolling; its default would damp the wheel across the whole page. It shows `client_provided` records, the same exception as Administrative Experience.
+- **Small text colour:** muted grey `#737B74` falls below WCAG AA contrast on the page background, so captions and metadata use muted green `#586B5D`.
+- **Types:** the entities share one file, `src/types/content.ts`, and include only the fields in use.
+
+---
+
+### Hero notes
+
+- Images are imported from `src/assets/Images/hero-section/`, not through the media registry.
+- Copy lives in `heroCopy` in `src/content/profile/profile.ts`.
+- The name is deliberately larger than the 104px H1 in `design.md`, and the text is right-aligned.
+- Light page-colour gradients sit over the background and the bottom of the portrait (client request).
+- Portrait and background are positioned together so the cutout covers the same person in the photograph. Re-check this if either image changes.
+- Entrance motion is CSS only (the `enter` utility), applied when the visitor has no reduced-motion preference.
 
 ## 17. Final Acceptance Checklist
 

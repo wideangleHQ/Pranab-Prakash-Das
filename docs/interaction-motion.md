@@ -844,7 +844,6 @@ The following is a motion-planning guide, not a fixed implementation requirement
 |---|---|
 | Hero | Refined headline reveal + subtle image reveal |
 | Beyond the Position | Simple text and image entrance |
-| Early Life | Editorial image reveal |
 | Career at a Glance | Number emphasis + restrained entrance |
 | Leadership Journey | Sticky image with changing narrative on desktop |
 | Ministerial Experience | Simple content transitions |

@@ -43,18 +43,23 @@ The website will follow this sequence:
 
 1. Hero — The Introduction
 2. Introduction — Beyond the Position
-3. Early Life & Personal Background
-4. Career at a Glance
-5. The Journey of Leadership — Political Timeline
-6. Administrative Experience & Ministerial Responsibilities
-7. Areas of Public Contribution
-8. Leadership & Organisational Responsibilities
-9. Rooted in Odisha — Jajpur & Cultural Heritage
-10. Public Life — Events, Engagements & Media
-11. Personal Interests & Beyond Politics
-12. Closing Statement & Official Contact
+3. Career at a Glance
+4. The Journey of Leadership — Political Timeline
+5. Administrative Experience & Ministerial Responsibilities
+6. Areas of Public Contribution
+7. Leadership & Organisational Responsibilities
+8. Rooted in Odisha — Jajpur & Cultural Heritage
+9. Public Life — Events, Engagements & Media
+10. Personal Interests & Beyond Politics
+11. Closing Statement & Official Contact
 
 These are content sections within one continuous page, not separate website pages.
+
+There is deliberately no separate early-life section: a section is not created without enough verified information to fill it.
+
+- Jajpur roots belong in **Rooted in Odisha**.
+- Entry into public life belongs in **The Journey of Leadership**, once verified.
+- Family background appears only if the client supplies reliable information and approves its inclusion.
 
 ---
 
@@ -113,9 +118,9 @@ A concise editorial biography introducing his background, association with Jajpu
 
 ### Content structure
 
-**Paragraph 01 — Personal Background**
+**Paragraph 01 — Identity & Roots**
 
-Introduce Pranab Prakash Das, his family background and association with Jajpur.
+Introduce Pranab Prakash Das and his association with Jajpur.
 
 **Paragraph 02 — Entry into Politics**
 
@@ -136,71 +141,7 @@ Approximately 120–180 words.
 
 ---
 
-## SECTION 03 — EARLY LIFE & PERSONAL BACKGROUND
-
-**Purpose:** Present his formative years, family background and personal foundations.
-
-### Suggested heading
-
-"Where the Journey Began."
-
-### Card 01 — Early Life & Roots
-
-**Information to include:**
-- Birth date.
-- Birthplace.
-- Childhood and upbringing.
-- Connection with Jajpur.
-- Early influences.
-
-**Editorial direction:**
-
-Describe his formative years and the environment that shaped his early life.
-
-**Media requirement:** Authentic early-life or family photographs, if available and approved.
-
-### Card 02 — Family & Legacy
-
-**Information to include:**
-- Father's name: Late Ashok Kumar Das.
-- Mother's name: Sandhya Rani Das.
-- Father's political background.
-- Family's association with public life.
-- Influence of family background on his political journey.
-
-**Editorial direction:**
-
-Explore the political and personal legacy of his family, particularly the influence of his father.
-
-Avoid presenting his political career as solely inherited. His own electoral journey and responsibilities should receive independent attention.
-
-### Card 03 — Education & Personal Development
-
-**Information to include:**
-- Educational institutions.
-- Academic qualifications.
-- Years of study.
-- Personal interests.
-- Reading and cultural interests.
-
-**Editorial direction:**
-
-Present his educational background and interests as part of his personal profile.
-
-**Verification requirement:** Educational qualification needs confirmation against authoritative records because available biographies contain discrepancies.
-
-### Supporting layout
-
-Three editorial cards with:
-- Card number.
-- Short heading.
-- Supporting photograph.
-- Concise description.
-- Optional expanded biography.
-
----
-
-## SECTION 04 — CAREER AT A GLANCE
+## SECTION 03 — CAREER AT A GLANCE
 
 **Purpose:** Provide an immediate overview of significant milestones in his public career.
 
@@ -262,7 +203,7 @@ All election figures and political appointments must be verified before publicat
 
 ---
 
-## SECTION 05 — THE JOURNEY OF LEADERSHIP
+## SECTION 04 — THE JOURNEY OF LEADERSHIP
 
 **Purpose:** Present the political journey through a visually engaging chronological timeline.
 
@@ -342,7 +283,7 @@ All election figures and political appointments must be verified before publicat
 
 ---
 
-## SECTION 06 — ADMINISTRATIVE EXPERIENCE & MINISTERIAL RESPONSIBILITIES
+## SECTION 05 — ADMINISTRATIVE EXPERIENCE & MINISTERIAL RESPONSIBILITIES
 
 **Purpose:** Explain his experience in government and the responsibilities associated with his ministerial tenure.
 
@@ -393,7 +334,7 @@ Introduce his ministerial appointment in the Naveen Patnaik government following
 
 ---
 
-## SECTION 07 — AREAS OF PUBLIC CONTRIBUTION
+## SECTION 06 — AREAS OF PUBLIC CONTRIBUTION
 
 **Purpose:** Showcase documented areas of engagement through visually rich editorial cards.
 
@@ -481,7 +422,7 @@ Every contribution card should contain:
 
 ---
 
-## SECTION 08 — LEADERSHIP & ORGANISATIONAL RESPONSIBILITIES
+## SECTION 07 — LEADERSHIP & ORGANISATIONAL RESPONSIBILITIES
 
 **Purpose:** Highlight his organisational role and responsibilities within the Biju Janata Dal.
 
@@ -540,65 +481,27 @@ Explain the organisational context of these appointments.
 
 ---
 
-## SECTION 09 — ROOTED IN ODISHA / JAJPUR & CULTURAL HERITAGE
+## SECTION 08 — ROOTED IN ODISHA
 
-**Purpose:** Establish the cultural and regional dimension of his identity.
+**Purpose:** A short cultural interlude linking him with Odisha, particularly Jajpur.
 
-### Suggested heading
+**Layout:** One row on desktop: heading and introduction, then three points. No large cards, background imagery or added paragraphs.
 
-"Rooted in Odisha."
+- **Eyebrow:** REGIONAL IDENTITY
+- **Heading:** "Rooted in Odisha."
+- **Introduction:** "A land shaped by history, culture and tradition — Odisha represents the roots of a rich regional identity."
 
-### Suggested introductory direction
+| Point | Icon | Copy |
+|---|---|---|
+| Jajpur | map pin | A historic region of Odisha, known for its deep cultural and archaeological heritage. |
+| Maa Biraja & Biraja Khetra | landmark | An enduring symbol of Jajpur's spiritual and cultural identity. |
+| Odisha's Heritage | layers | A legacy of historic monuments, traditions and cultural expression. |
 
-Explore Jajpur's cultural, historical and spiritual significance and its place within his public identity.
-
-### CARD 01 — Jajpur: A Historical Identity
-
-**Content focus:**
-- Jajpur's history.
-- Its cultural importance.
-- Historical landmarks.
-- Its identity within Odisha.
-
-### CARD 02 — Maa Biraja & Biraja Khetra
-
-**Content focus:**
-- Historical and religious significance of Biraja Khetra.
-- Cultural identity of the region.
-- Associated traditions and heritage.
-
-### CARD 03 — Buddhist Heritage
-
-**Content focus:**
-- Buddhist archaeological heritage.
-- Historical sites around Jajpur.
-- Preservation and recognition of regional heritage.
-- His documented interest in archaeological heritage.
-
-### CARD 04 — Odisha's Cultural Traditions
-
-**Content focus:**
-- Local cultural practices.
-- Literature and artistic heritage.
-- Regional festivals.
-- Community traditions.
-
-### Visual direction
-
-This should be one of the most visually distinctive website sections.
-
-Use authentic photographs of:
-- Biraja Temple.
-- Historical architecture.
-- Archaeological sites.
-- Odisha's landscapes.
-- Cultural celebrations.
-
-Avoid treating regional heritage as a personal political achievement.
+The copy is client-supplied. Photographs may be added only when authentic, correctly identified and rights-cleared. Avoid treating regional heritage as a personal political achievement.
 
 ---
 
-## SECTION 10 — PUBLIC LIFE / EVENTS, ENGAGEMENTS & MEDIA
+## SECTION 09 — PUBLIC LIFE / EVENTS, ENGAGEMENTS & MEDIA
 
 **Purpose:** Present an authentic visual record of his public life and media presence.
 
@@ -668,7 +571,7 @@ Each item should support:
 
 ---
 
-## SECTION 11 — PERSONAL INTERESTS & BEYOND POLITICS
+## SECTION 10 — PERSONAL INTERESTS & BEYOND POLITICS
 
 **Purpose:** Present a more human and personal dimension of the individual.
 
@@ -717,35 +620,24 @@ Use verified information from his biography and client-approved material.
 
 ---
 
-## SECTION 12 — CLOSING STATEMENT & OFFICIAL CONTACT
+## SECTION 11 — CLOSING STATEMENT & CONTACT (`#closing-contact`)
 
-**Purpose:** Conclude the website with a strong editorial impression.
+**Eyebrow:** A NOTE ON PUBLIC SERVICE
 
-### Suggested heading
+**Quotation:** "I am here to serve the people and take developmental works to the next level."
 
-"An Ongoing Journey in Public Life."
+**Attribution:** — Pranab Prakash Das · Sambalpur campaign, March 2024
 
-### Suggested closing paragraph
+**Source:** PTI report of 30 March 2024, carried by Outlook India and National Herald (`source-outlook-2024`, `source-nationalherald-2024`). Quote it exactly; do not paraphrase inside quotation marks.
 
-"From his early association with Jajpur to his years in legislative and organisational responsibilities, Pranab Prakash Das's public journey reflects several chapters of political and administrative experience in Odisha.
+**Get in Touch** — "For correspondence and public enquiries."
 
-This profile brings together the milestones, responsibilities and public engagements that have shaped his journey."
+| Channel | Value | Qualification |
+|---|---|---|
+| Email — official legislative directory | pp.das.ola@nic.in | Client-supplied; not confirmed. His Jajpur MLA term ended in June 2024, so check the mailbox is still read. |
+| X | @pranabpdas | Named in March 2024 news photo credits; profile not opened. |
 
-### Supporting elements
-
-- Official portrait.
-- Name and professional identification.
-- Verified social media profiles.
-- Official office contact information.
-- Copyright and website credits.
-
-### Footer content
-
-- Pranab Prakash Das.
-- Former Member, Odisha Legislative Assembly.
-- Navigation links to the relevant page sections.
-- Verified social media links.
-- Copyright information.
+A personal email, mobile number and Bhubaneswar address from a 2019 Assembly directory are historical and unconfirmed. Do not publish or store them unless the office confirms them. No contact form.
 
 ---
 
@@ -837,7 +729,6 @@ The following material should be requested to complete the website.
 ### Personal Material
 
 - Official high-resolution portraits.
-- Early-life photographs.
 - Family photographs approved for publication.
 - Educational background and institution details.
 - Client-approved personal biography.
@@ -882,7 +773,7 @@ The website should communicate three interconnected dimensions:
 
 **THE PERSON**
 
-His background, family, education, interests and personal journey.
+His public identity, perspective and interests.
 
 **THE LEADER**
 
@@ -896,23 +787,21 @@ The final website must present these dimensions as one continuous editorial narr
 
 ## FINAL WEBSITE STORYTELLING SEQUENCE
 
-PERSONAL BACKGROUND  
+IDENTITY  
 ↓  
-INTRODUCTION TO PUBLIC LIFE  
+PERSPECTIVE  
 ↓  
-CAREER AT A GLANCE  
+CAREER  
 ↓  
-POLITICAL JOURNEY  
+LEADERSHIP  
 ↓  
-ADMINISTRATIVE EXPERIENCE  
+RESPONSIBILITIES  
 ↓  
-PUBLIC CONTRIBUTIONS  
+CONTRIBUTIONS  
 ↓  
-ORGANISATIONAL LEADERSHIP  
+REGIONAL CONNECTION  
 ↓  
-CULTURAL & REGIONAL IDENTITY  
-↓  
-PUBLIC ENGAGEMENTS & MEDIA  
+PUBLIC ENGAGEMENT  
 ↓  
 PERSONAL DIMENSION  
 ↓  

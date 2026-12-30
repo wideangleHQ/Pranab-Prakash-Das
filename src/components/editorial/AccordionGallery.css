@@ -1,0 +1,257 @@
+.accordion-gallery {
+  --ag-accent: #ffffff;
+  --ag-overlay: #060010;
+  --ag-text: #ffffff;
+  --ag-gap: 10px;
+  --ag-radius: 16px;
+  --ag-media-size: 320px;
+
+  display: flex;
+  flex-direction: row;
+  gap: var(--ag-gap);
+  width: 100%;
+  max-width: 100%;
+  perspective: 1400px;
+  perspective-origin: 50% 50%;
+}
+
+.accordion-gallery--vertical {
+  flex-direction: column;
+}
+
+.ag-panel {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: var(--ag-radius);
+  cursor: pointer;
+  display: block;
+  text-decoration: none;
+  outline: none;
+  transform-style: preserve-3d;
+  transform-origin: center center;
+  background: #0b0b0c;
+  will-change: flex-grow, transform;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ag-panel--active {
+  cursor: default;
+}
+
+.ag-panel:focus-visible {
+  box-shadow: inset 0 0 0 2px var(--ag-accent);
+}
+
+.ag-panel:focus-visible .ag-panel__frame {
+  inset: 3px;
+}
+
+.ag-panel__frame {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+.ag-panel__media {
+  --ag-gray: 1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--ag-media-size);
+  height: 100%;
+  filter: grayscale(var(--ag-gray));
+  will-change: transform, filter;
+}
+
+.accordion-gallery--vertical .ag-panel__media {
+  width: 100%;
+  height: var(--ag-media-size);
+}
+
+.ag-panel__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Bottom gradient, faded in on the open panel only. */
+.ag-panel__overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(
+    0deg,
+    color-mix(in srgb, var(--ag-overlay) 95%, transparent) 0%,
+    color-mix(in srgb, var(--ag-overlay) 80%, transparent) 55%,
+    transparent 100%
+  );
+}
+
+/* Vertical title on a closed panel, with just enough shade to read it. */
+.ag-panel__side {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 1.25rem 1rem;
+  background: linear-gradient(
+    0deg,
+    color-mix(in srgb, var(--ag-overlay) 65%, transparent),
+    transparent
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ag-panel--active .ag-panel__side {
+  opacity: 0;
+}
+
+.ag-panel__side-title {
+  max-height: 100%;
+  color: var(--ag-text);
+  font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 1.8vw, 1.75rem);
+  line-height: 1.1;
+  text-shadow: 0 0 8px rgb(0 0 0 / 0.75);
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+/* Shown on stacked, closed panels only. */
+.ag-panel__hint {
+  display: none;
+}
+
+.ag-panel__label {
+  position: absolute;
+  left: 1.25rem;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  display: flex;
+  align-items: stretch;
+  gap: 12px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.ag-panel__bar {
+  flex: 0 0 auto;
+  width: 2px;
+  background: var(--ag-accent);
+  opacity: 0;
+}
+
+/* Fixed to the open width, so the text does not rewrap while a panel grows. */
+.ag-panel__text {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 8px;
+  width: calc(var(--ag-media-size) / 1.22 - 3.375rem);
+  max-width: 62ch;
+  color: var(--ag-text);
+  font-family: var(--font-sans);
+  opacity: 0;
+}
+
+.ag-panel--active .ag-panel__text {
+  pointer-events: auto;
+  user-select: text;
+}
+
+.ag-panel__year {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+}
+
+.ag-panel__title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.625rem, 2.6vw, 2.5rem);
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.ag-panel__designation {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.ag-panel__description {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+/* Stacked: the open panel takes the height its text needs. */
+@media (max-width: 767px) {
+  .accordion-gallery {
+    flex-direction: column;
+    perspective: none;
+    height: auto !important;
+  }
+
+  .ag-panel {
+    flex: 0 0 auto !important;
+    min-height: 6rem;
+    transform: none !important;
+  }
+
+  .accordion-gallery .ag-panel__media {
+    width: 100%;
+    height: 100%;
+    transform: translate(-50%, -50%) !important;
+  }
+
+  /* Closed panels are wide, short rows here, so the title reads across. */
+  .ag-panel__side {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    gap: 0.375rem;
+    padding-block: 0.75rem;
+  }
+
+  .ag-panel__hint {
+    display: block;
+    color: var(--ag-text);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1.2;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+    text-shadow: 0 0 8px rgb(0 0 0 / 0.75);
+  }
+
+  .ag-panel__side-title {
+    writing-mode: horizontal-tb;
+    transform: none;
+  }
+
+  .ag-panel--active .ag-panel__label {
+    position: relative;
+    inset: auto;
+    padding: 120px 16px 16px;
+  }
+
+  .ag-panel__text {
+    width: auto;
+    flex: 1 1 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ag-panel,
+  .ag-panel__media {
+    will-change: auto;
+  }
+}

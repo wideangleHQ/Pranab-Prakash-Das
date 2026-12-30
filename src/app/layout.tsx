@@ -34,12 +34,14 @@ export const metadata: Metadata = {
     template: "%s | Pranab Prakash Das",
   },
   description:
-    "Personal profile website of Pranab Prakash Das — development environment foundation.",
+    "Personal profile of Pranab Prakash Das, popularly known as Bobby Das.",
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
+  // Lets the safe-area insets in globals.css take effect.
+  viewportFit: "cover",
   themeColor: "#F3F5F1",
 };
 
@@ -51,6 +53,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${instrumentSerif.variable} ${instrumentSans.variable} ${notoSansOriya.variable}`}
     >
       <body className="font-sans antialiased">{children}</body>

@@ -68,7 +68,6 @@ The website will use the following primary content entities.
 | Entity | Purpose |
 |---|---|
 | Profile | Core identity and introductory information |
-| Biography | Early life, background and personal story |
 | CareerMilestone | Political and professional timeline |
 | CareerStatistic | Career highlights and numerical facts |
 | PublicRole | Ministerial and organisational responsibilities |
@@ -117,33 +116,9 @@ The Profile entity stores the primary identity and introductory information.
 
 ---
 
-## 5. Biography Entity
+## 5. Background Information
 
-This entity stores the personal background and early-life narrative.
-
-### Suggested fields
-
-| Field | Type | Description |
-|---|---|---|
-| id | string | Unique identifier |
-| title | LocalizedText | Biography heading |
-| introduction | LocalizedText | Introductory paragraph |
-| content | LocalizedText | Main biography |
-| period | string | Relevant life period |
-| imageAssetIds | string[] | Related approved photographs |
-| sourceIds | string[] | Supporting sources |
-| verificationStatus | VerificationStatus | Editorial status |
-| displayOrder | number | Narrative ordering |
-
-### Content categories
-
-- Family background.
-- Early life.
-- Education.
-- Personal influences.
-- Entry into public life.
-
-Only publish details supported by reliable information or explicitly approved and appropriately attributed personal accounts.
+There is no separate Biography entity or early-life section. Jajpur roots are recorded as RegionalAssociation, and entry into public life as a CareerMilestone. Publish family background only when the client supplies reliable information and approves it.
 
 ---
 
@@ -617,8 +592,7 @@ The content entities must map to the approved single-page storytelling sequence.
 | Website section | Primary content entities |
 |---|---|
 | Hero / Introduction | Profile, MediaAsset |
-| Beyond the Position | Profile, Biography |
-| Early Life & Background | Biography, MediaAsset |
+| Beyond the Position | Profile, MediaAsset |
 | Career at a Glance | CareerStatistic |
 | Journey of Leadership | CareerMilestone |
 | Administrative Experience | PublicRole, CareerMilestone |
@@ -642,9 +616,6 @@ src/
 ├── content/
 │   ├── profile/
 │   │   └── profile.ts
-│   │
-│   ├── biography/
-│   │   └── biography.ts
 │   │
 │   ├── career/
 │   │   ├── milestones.ts

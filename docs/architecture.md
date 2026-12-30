@@ -94,7 +94,6 @@ Therefore, use static rendering wherever possible.
 | Content | Rendering |
 |---|---|
 | Main profile page | Static generation |
-| Biography | Static |
 | Career timeline | Static |
 | Public contributions | Static |
 | Leadership information | Static |
@@ -174,7 +173,6 @@ pranab-prakash-das/
 │   │   ├── sections/
 │   │   │   ├── HeroSection.tsx
 │   │   │   ├── BeyondPositionSection.tsx
-│   │   │   ├── EarlyLifeSection.tsx
 │   │   │   ├── CareerAtGlanceSection.tsx
 │   │   │   ├── LeadershipJourneySection.tsx
 │   │   │   ├── MinisterialExperienceSection.tsx
@@ -207,7 +205,6 @@ pranab-prakash-das/
 │   │
 │   ├── content/
 │   │   ├── profile.ts
-│   │   ├── biography.ts
 │   │   ├── career.ts
 │   │   ├── contributions.ts
 │   │   ├── leadership.ts

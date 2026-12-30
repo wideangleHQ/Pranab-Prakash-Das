@@ -1,0 +1,68 @@
+.scroll-stack {
+  position: relative;
+  width: 100%;
+}
+
+.scroll-stack--contained {
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+/* Same content edges as the site's `shell`. */
+.scroll-stack__inner {
+  position: relative;
+  max-width: calc(100rem + 2 * var(--page-gutter));
+  margin-inline: auto;
+  padding-inline: var(--page-gutter);
+  /* Stays under the last card once the stack scrolls away. */
+  padding-bottom: var(--page-gutter);
+}
+
+.scroll-stack__slot {
+  position: sticky;
+}
+
+/*
+ * The height leaves room for the pin position (5rem), three 24px offsets and
+ * the same space below as at the sides.
+ */
+.scroll-stack-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: max(26rem, calc(100svh - 5rem - 72px - var(--page-gutter)));
+  overflow: hidden;
+  border-radius: 0;
+  background: #0b0b0c;
+  color: #ffffff;
+  box-shadow: 0 -12px 40px -16px rgb(0 0 0 / 0.35);
+  transform-origin: 50% 0;
+  will-change: transform;
+}
+
+.scroll-stack-card__shade {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: #000;
+  opacity: var(--scroll-stack-dim, 0);
+  pointer-events: none;
+}
+
+/* Reduced motion, or a screen too short to hold a card: a plain list. */
+@media (prefers-reduced-motion: reduce), (max-height: 35.99rem) {
+  .scroll-stack__slot {
+    position: static;
+  }
+
+  .scroll-stack-card {
+    transform: none !important;
+  }
+
+  .scroll-stack-card__shade {
+    display: none;
+  }
+}

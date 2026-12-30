@@ -1,8 +1,8 @@
 # Pranab Prakash Das — Personal Profile Website
 
-This repository contains the production-ready Next.js development foundation for the Pranab Prakash Das personal profile website.
+This repository contains the single-page Next.js website for the personal profile of Pranab Prakash Das.
 
-> **Current status:** Environment and project architecture setup only. Visual design, page sections, profile content, and animations have not been implemented yet.
+> **Current status:** Homepage skeleton. All 11 sections, navigation and responsive layouts are in place. Copy and photographs are bracketed placeholders awaiting verified content; visual refinement and the motion system come later.
 
 ## Technology Stack
 
@@ -47,6 +47,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 | `npm run start`        | Run the compiled production server            |
 | `npm run lint`         | Run ESLint across the repository              |
 | `npm run typecheck`    | Run TypeScript type checking (`tsc --noEmit`) |
+| `npm test`             | Check content records and publishing rules    |
 | `npm run format`       | Format files with Prettier                    |
 | `npm run format:check` | Check formatting without modifying files      |
 
